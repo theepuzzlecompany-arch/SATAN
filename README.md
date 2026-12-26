@@ -42,3 +42,5 @@ daddy won, yes!
 daddy won, yes!
 daddy wins.
 oh!
+Oh, BlueDaBaDe!, Oh, BlueTheDada!
+Oh, IfItWereGreenThemWouldDie.
